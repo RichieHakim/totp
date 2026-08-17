@@ -21,7 +21,7 @@ DEFAULT_LOG_LEVEL = logging.WARNING
 DEFAULT_LOG_FORMAT = "%(levelname)s: %(message)s"
 
 # number of seconds waiting for server to return the expected phrase before a timeout occures
-PEXPECT_TIMEOUT_SECONDS = 10
+PEXPECT_TIMEOUT_SECONDS = 60
 
 # when checking if a tunnel exists, max time in seconds to wait for a response before failing
 MAX_TIMEOUT_CHECK_TUNNEL = 10
